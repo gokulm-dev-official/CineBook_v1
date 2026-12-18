@@ -1,0 +1,84 @@
+
+# ==========================================
+# DEPENDENCIES
+# ==========================================
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ==========================================
+# TESTING
+# ==========================================
+coverage/
+frontend/coverage/
+backend/coverage/
+
+# ==========================================
+# NEXT.JS
+# ==========================================
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# ==========================================
+# PRODUCTION / BUILD
+# ==========================================
+build/
+dist/
+
+# ==========================================
+# ENVIRONMENT VARIABLES - NEVER UPLOAD SECRETS
+# ==========================================
+.env
+.env.*
+!.env.example
+
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# ==========================================
+# VERCEL
+# ==========================================
+.vercel/
+frontend/.vercel/
+
+# ==========================================
+# TYPESCRIPT
+# ==========================================
+*.tsbuildinfo
+frontend/next-env.d.ts
+
+# ==========================================
+# LOGS / DEBUG
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ==========================================
+# MISC
+# ==========================================
+.DS_Store
+Thumbs.db
+*.pem
+
+# ==========================================
+# EDITORS
+# ==========================================
+.vscode/
+.idea/
